@@ -1,0 +1,205 @@
+.Book{
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.BookingTitle {
+    width: 100%;
+    background:linear-gradient(70deg, #1e1c1c 30%, #363636 70%);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: 15px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    color: white;
+    border-radius: 20px;
+}
+
+.BookingCamera {
+    display: flex;
+    width: 1200px;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 30px;
+    border-bottom: 2px solid #77777775;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+
+.BookingIcons{
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+}
+
+
+.CameraSelectionButtons {
+    display: flex;
+    align-items: start;
+    margin: auto;
+}
+
+
+
+#CameraSelectionButton {
+    margin-left: 30px;
+    display: flex;
+    border: 1px solid #77777763;
+    background-color: white;
+    width: 20%;
+    height: 100px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.226);
+}
+
+.CameraSelectionButton {
+    display: flex;
+    
+    flex-direction: column;
+    justify-content: center;
+}
+
+#CameraSelectionButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(26, 26, 26, 0.3);
+    border: black 2px solid;
+    background-color: rgba(200, 200, 200, 0.447);
+    cursor: pointer;
+    transition: 1s ease;
+}
+
+
+.Marg {
+    margin-top: 20px;
+}
+
+.Total {
+    color: #777;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-left: 30px;
+    background:linear-gradient(70deg, #1e1c1c 30%, #363636 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 30px;
+    width: 300px;
+}
+
+.Total p {
+    font-size: 30px;
+    color: white;
+}
+
+.BookContact {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    margin-top: 30px;
+    width: 400px;
+    border: #8d8b8ba2 1px solid;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.112);
+}
+
+.BookInput {
+    margin: 5px ;
+    display: flex;
+    justify-content: space-between;
+}
+
+.BookInput input {
+    border: 1px solid #e5e7eb;
+    border-radius: 5px;
+    font-size: 13px;
+    outline: none;
+    padding: 10px;
+    background-color: rgba(233, 233, 233, 0.432);
+}
+
+.BookTextarea {
+    border: 1px solid #e5e7eb;
+    border-radius: 5px;
+    font-size: 13px;
+    outline: none;
+    padding: 10px;
+    resize: none;
+    margin-top: 5px;
+    background-color: rgba(233, 233, 233, 0.432);
+}
+
+.Contact {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    border-bottom: #a4a3a37d 1px solid;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 15px;
+    height: 55px;
+}
+
+.BookingButton button {
+    background: linear-gradient(to right, #000, #444);
+    color: whitesmoke;
+    margin: 7px;
+    padding: 5px;
+    border-radius: 7px;
+    
+}
+
+
+@media (max-width: 768px) {
+    .BookingCamera {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .CameraSelectionButtons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #CameraSelectionButton {
+        width: 90%;
+        margin-bottom: 20px;
+       
+    }
+
+    .Total {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .BookContact {
+        width: 80%;
+    }
+
+    .BookInput {
+        flex-direction: column;
+        margin: 0;
+    }
+
+    .BookInput input {
+        margin: 5px;
+    }
+
+    .BookTextarea {
+        height: 50px;
+    }
+
+    .Contact{
+        padding-left: -60px;
+    }
+}

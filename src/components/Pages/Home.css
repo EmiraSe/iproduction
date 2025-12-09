@@ -1,0 +1,244 @@
+body {
+   background:  rgb(255, 255, 255); 
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.HomePage  {
+      background: rgb(250, 250, 250);
+      width: 100%;
+      display: flex;
+      justify-content:center ;
+      border: red 0px solid;
+      padding-top: 20px;
+      margin-top: 70px;
+}
+
+.HomeContainer {
+   width: 93%;
+   display: flex;
+   justify-content: center;
+   margin: auto;
+   border: red 0px solid;
+   padding-bottom: 30px;
+   padding-top: 10px;
+}
+
+
+
+
+.Headline{
+   width: 100%;
+   margin: auto;
+}
+
+h1 {
+   font-size: 40px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p {
+   margin-top: -15px;
+   margin-bottom: 20px;
+   color: #777;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.BookButton{
+   background-color: #000000;
+   color: white;
+   padding: 10px 10px;
+   border: none;
+   border-radius: 7px;
+   font-size: 13px;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.BookButton:hover {
+   background: linear-gradient(135deg, #333 0%, #1a1a1a 100%);
+   transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(26, 26, 26, 0.3);
+}
+
+
+@media (max-width: 768px) {
+
+   .HomePage{
+      width: 100%;
+   }
+   .HomeContainer {
+      width: 100%;
+      flex-direction: column;
+      padding: 10px;
+      margin: -33px auto;
+   }
+
+   .Headline {
+      text-align: left;
+      margin-bottom: 20px;
+      padding: 30px;
+   }
+
+   .Headline p {
+      font-size: 14px;
+   }
+
+   .Headline h1{
+      font-size: 37px;
+   }
+
+   .slider-section {
+      width: 90%;
+   }
+}
+
+
+.AboutUs {
+   margin:50px auto;
+   width: 90%;
+   display: flex;
+   justify-content: space-between;
+  
+   padding-bottom: 30px;
+}
+
+.AboutImg {
+   width: 30%;
+   border-radius: 10px;
+}
+
+.AboutText p {
+   color: #777;
+   margin-top: -10px;
+   text-align: left;
+   font-size: 14px;
+   line-height: 20px;
+   
+}
+
+.P {
+   width: 70%;
+}
+
+.AboutText  {
+   text-align: left;
+   margin-top: 30px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+
+@media (max-width: 768px) {
+
+   .AboutUs {
+      flex-direction: column;
+      align-items: center;
+   }
+
+   .AboutImg {
+      display: none;
+   }
+
+   .AboutText {
+      margin-top: 20px;
+      
+   }
+
+   .AboutText h1 {
+      font-size: 35px; ;
+   }
+
+   .P {
+      width: 100%;
+   }
+}
+
+
+.Reviews {
+   background: rgb(250, 250, 250);
+   display: flex;
+   flex-direction: column;
+   width: 100%;
+} 
+
+
+.testimonials {
+   width: 90%;
+   display: flex;
+   gap: 30px;
+   justify-content: center;
+   padding: 20px 20px;
+   margin: auto;
+   margin-bottom: 40px;
+ }
+ 
+ .testimonial-card {
+   background: #fff;
+   width: 360px;
+   padding: 20px;
+   border-radius: 20px;
+   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.103);
+   transition: transform 0.3s ease;
+ }
+ 
+ .testimonial-card:hover {
+   transform: translateY(-5px);
+ }
+ 
+ .testimonial-text {
+   padding-top: 20px;
+   font-size: 13px;
+   font-style: italic;
+   line-height: 1.6;
+   color: #777;
+   margin-bottom: 25px;
+ }
+ 
+ .testimonial-name {
+   font-size: 15px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   margin: 0;
+   color: #111;
+ }
+ 
+ .testimonial-type {
+   margin-top: 10px;
+   color: #777;
+   font-size: 13px;
+ }
+
+.ReviewTitle {
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   margin: 20px auto;
+}
+
+.ReviewTitle p {
+   padding-left: 100px;
+}
+
+@media (max-width: 768px) {
+
+   .testimonials {
+      flex-direction: column;
+      align-items: center;
+      width: 90%;
+      margin: auto;
+      margin-bottom: 30px;
+      border: red 1px solid;
+   }
+
+   .testimonial-card {
+      width: 70%;
+      margin: auto;
+   }
+
+   .ReviewTitle p {
+      padding-left: 20px;
+   }
+
+  .ReviewTitle {
+      text-align: center;
+      padding: 20px;
+  }
+}

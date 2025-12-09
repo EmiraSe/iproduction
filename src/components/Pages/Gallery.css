@@ -1,0 +1,106 @@
+.Gallery1 {
+    margin-top: 70px;
+}
+
+
+.gallery-image {
+    width: 200px;
+}
+
+.gallery-image:hover {
+    transform: scale(2);
+    transition: transform 0.3s ease;
+}
+
+.Container {
+    width: 100%;
+    margin:  auto;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.112);
+    display: flex;
+    flex-direction: column;
+}
+
+.Title {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: auto ;
+    width: 50%;
+}
+
+.Title h1 {
+   font-family: 'Times New Roman', Times, serif;
+}
+
+.Link {
+    text-decoration: none;
+    color:#777;
+}
+
+.Link:hover {
+    text-shadow: 0 5px 15px rgba(26, 26, 26, 0.3);
+}
+
+.Image {
+    width: 200px;
+    border-radius: 20px;
+}
+
+
+
+.RowImages {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: row;
+    padding-bottom: 40px;
+}
+
+.Image:hover {
+    cursor: pointer;
+    transform: scale(1.7);
+    transition: transform 0.3s ease;
+    border-radius: 0px;
+}
+
+.ImageLeft:hover {
+    padding-left: 70px;
+}
+
+.ImageRight:hover {
+    padding-right: 70px;
+}
+
+@media (max-width: 768px) {
+    .RowImages {
+        flex-direction: column;
+    }
+
+    .Container {
+        width: 100%;
+        
+    }
+
+
+    .Gallery1 {
+        width: 100%;
+       
+    }
+
+    .Image {
+        width: 300px;
+    }
+
+    .Image:hover {
+        transform:none;
+        border-radius: 20px;
+    }
+    
+    .ImageLeft:hover {
+        padding-left: 0px;
+    }
+
+    .ImageRight:hover {
+        padding-right: 0px;
+        
+    }
+}

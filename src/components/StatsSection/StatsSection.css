@@ -1,0 +1,47 @@
+.stats-section {
+    background:linear-gradient(70deg, #1e1c1c 30%, #363636 70%);;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .stats-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+  }
+  
+  .stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-wrap: wrap;
+  }
+  
+  .stat-box {
+    max-width: 300px;
+    
+  }
+  
+  .stat-number {
+    font-size: 60px;
+    font-weight: 700;
+    color: #e00000b1;
+  }
+  
+  .plus {
+    font-size: 60px;
+    color: #e00000b1;
+  }
+  
+  .stat-box h3 {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: 600;
+  }
+  
+  .stat-box p {
+    font-size: 15px;
+    margin-top: 10px;
+    opacity: 0.85;
+  }
